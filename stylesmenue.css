@@ -1,0 +1,313 @@
+
+body {
+  font-family: 'Vazir', sans-serif;
+  direction: rtl;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.top-banner img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.header {
+  background-color: white;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+}
+
+.right-side {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+}
+
+.logo {
+  width: 180px;
+  height: auto;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  position: relative;
+  flex: 1;
+  max-width: 600px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 10px 44px 10px 12px;
+  border: none;
+  background-color: #f0f0f1;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #333;
+}
+
+.search-icon {
+  position: absolute;
+  right: 12px;
+  width: 20px;
+  height: 20px;
+  fill: #999;
+  pointer-events: none;
+}
+
+.left-side-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.left-side-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-icon {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #333;
+}
+
+.login-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  background-color: white;
+  font-size: 13px;
+  color: #333;
+  cursor: pointer;
+}
+
+.location-box {
+  display: flex;
+  align-items: center;
+  background-color: #fff3e0;
+  color: #f57224;
+  padding: 4px 8px;
+  border-radius: 20px;
+  font-size: 12px;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.main-nav {
+  background-color: #fafafa;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  padding: 10px 24px;
+}
+
+.main-nav ul {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #666;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.main-nav a:hover {
+  color: #e6123d;
+}
+
+.main-nav {
+  background: white;
+  padding: 0 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.category-menu {
+  position: relative;
+}
+
+
+.main-nav {
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  padding: 10px 24px;
+  position: relative;
+  z-index: 100;
+}
+
+.category-menu {
+  position: relative;
+  display: inline-block;
+}
+
+.category-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.category-button:hover {
+  color: #e6123d;
+}
+
+.mega-menu {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 100%;
+  width: 800px;
+  background: #fff;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin-top: 8px;
+  z-index: 999;
+}
+
+
+/* فقط وقتی موس روی category-menu هست، mega-menu نشون بده */
+.category-menu:hover .mega-menu {
+  display: flex;
+}
+
+
+.category-list {
+  width: 240px;
+  background: #f9f9f9;
+  border-left: 1px solid #eee;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  display: block;
+  flex-direction: column;
+}
+
+.category-list li {
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #333;
+  border-bottom: 1px solid #eee;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.category-list li:hover {
+  background-color: #fff;
+  color: #e6123d;
+}
+
+.category-list i {
+  font-size: 18px;
+  min-width: 20px;
+}
+
+.subcategory-container {
+  flex: 1;
+  padding: 20px;
+  background-color: #fff;
+}
+
+.subcategory {
+  display: none;
+}
+
+.subcategory h4 {
+  margin-top: 0;
+  color: #ef394e;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.subcategory ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  columns: 2;
+  column-gap: 20px;
+}
+
+.subcategory ul li {
+  padding: 6px 0;
+  font-size: 13px;
+  color: #333;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.subcategory ul li:hover {
+  color: #e6123d;
+}
+
+/* آیکون رنگی */
+.red { color: #ef394e; }
+.blue { color: #3f51b5; }
+.orange { color: #ff9800; }
+.green { color: #4caf50; }
+.pink { color: #e91e63; }
+
+/* واکنش‌گرا اختیاری */
+@media (max-width: 768px) {
+  .mega-menu {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .category-list {
+    width: 100%;
+    border-left: none;
+    border-bottom: 1px solid #eee;
+  }
+
+  .subcategory-container {
+    padding: 10px;
+  }
+
+  .subcategory ul {
+    columns: 1;
+  }
+}
+.main-nav .mega-menu .category-list {
+  display: block !important;
+  flex-direction: column !important;
+}

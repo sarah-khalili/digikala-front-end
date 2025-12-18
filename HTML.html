@@ -1,0 +1,1365 @@
+<!DOCTYPE html>
+<html lang="fa">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="فروشگاه اینترنتی دیجی‌کالا - خرید آنلاین کالاهای دیجیتال، پوشاک، لوازم خانگی و..."
+    />
+
+    <title>صفحه اصلی دیجی‌کالا - نمونه</title>
+  
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <link href="https://cdn.fontcdn.ir/Font/Persian/IranYekan/IranYekan.css" rel="stylesheet" type="text/css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v30.1.0/Vazirmatn-font-face.css"
+      rel="stylesheet"
+    />
+    <link href="https://cdn.fontcdn.ir/Font/Persian/Vazir/Vazir.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="fonts.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="stylesmenue.css" />
+    <link rel="stylesheet" href="stylesmodal.css" />
+    <link rel="stylesheet" href="stylesmodal2.css" />
+    <link rel="stylesheet" href="stylesstory.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+
+
+    <style>
+      body {
+        margin: 0;
+      }
+      .swiper {
+        width: 100%;
+        max-width: 1440px;
+        height: 300px;
+        border-radius: 16px;
+        overflow: hidden;
+        margin: 20px auto;
+        position: relative;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      }
+  
+      .swiper-slide img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+  
+      /* کانتینر دکمه‌های ناوبری */
+      .custom-nav {
+        position: absolute;
+        bottom: 20px;
+        right: 20px;
+        display: flex;
+        gap: 8px;
+        z-index: 10;
+      }
+  
+      /* دکمه‌ها (دایره سفید) */
+      .swiper-button-next,
+      .swiper-button-prev {
+        all: unset;
+        width: 25px;
+        height: 25px;
+        background-color: white;
+        border-radius: 50%;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+      }
+
+  
+      /* آیکون داخلی فلش */
+      .swiper-button-next::after,
+      .swiper-button-prev::after {
+        font-size: 10px;
+        color: #333;
+      }
+  
+      .swiper-pagination {
+        bottom: 10px !important;
+      }
+    </style>
+    
+  </head>
+
+  <!-- <header class="header">
+        <div class="logo">دیجی‌کالا</div>
+        <div class="search-bar">
+            <input type="text" placeholder="جستجو در دیجی‌کالا">
+            <button class="search-button">🔍</button>
+        </div>
+        <div class="user-actions">
+            <a href="#" class="login">ورود / ثبت نام</a>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="#">دسته‌بندی‌ها</a></li>
+                <li><a href="#">پیشنهادهای شگفت‌انگیز</a></li>
+                <li><a href="#">تخفیف‌ها</a></li>
+            </ul>
+        </nav>
+    </header>
+-->
+<body>
+
+      <div class="top-banner">
+        <img src="https://dkstatics-public.digikala.com/digikala-adservice-banners/19fcead29b99b90abce06f7baf3714b299cb03e6_1744010845.jpg?x-oss-process=image/quality,q_95/format,webp"/>
+     </div>
+
+     <header class="header">
+        <div class="top-bar">
+            <div class="right-side">
+                <img src="https://www.digikala.com/brand/full-horizontal.svg" alt="لوگو" class="logo">
+                <div class="search-box">
+                    <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M15.5 14h-.79l-.28-.27a6.471 6.471 0 001.48-5.34C15.03 5.01 12.02 2 8.5 2S2 5.01 2 8.5 5.01 15 8.5 15c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zM8.5 13C6.01 13 4 10.99 4 8.5S6.01 4 8.5 4 13 6.01 13 8.5 10.99 13 8.5 13z"/>
+                    </svg>
+                    <input type="text" placeholder="جستجو در دیجی‌کالا...">
+                </div>
+            </div>
+            <div class="left-side-wrapper">
+                <div class="left-side-top">
+                    <div class="header-icon">
+                        <span class="material-icons">notifications_none</span>
+                    </div>
+                    <button class="login-button">
+                        <span class="material-icons">login</span>
+                        ورود | ثبت‌نام
+                    </button>
+                    <div class="header-icon">
+                        <span class="material-icons">shopping_cart</span>
+                    </div>
+                </div>
+                <div class="location-box">
+                    <span class="material-icons">location_on</span>
+                    شهر خود را انتخاب کنید
+                </div>
+            </div>
+        </div>
+    </header>
+
+      <nav class="main-nav">
+        <ul>
+          
+          <div class="category-menu group">
+            <button class="category-button">
+              <i class="fas fa-bars"></i>
+              دسته‌بندی کالاها
+            </button>
+        
+            <div class="mega-menu">
+              <!-- دسته‌بندی‌ها -->
+              <ul class="category-list">
+                <li data-target="cat1"><i class="fas fa-mobile-alt red"></i> موبایل</li>
+                <li data-target="cat2"><i class="fas fa-laptop blue"></i> کالای دیجیتال</li>
+                <li data-target="cat3"><i class="fas fa-couch orange"></i> خانه و آشپزخانه</li>
+                <li data-target="cat4"><i class="fas fa-blender green"></i> لوازم خانگی برقی</li>
+                <li data-target="cat5"><i class="fas fa-magic pink"></i> آرایشی و بهداشتی</li>
+              </ul>
+        
+              <!-- زیرمنوها -->
+              <div class="subcategory-container">
+                <div class="subcategory" id="cat1">
+                  <h4>موبایل</h4>
+                  <ul>
+                    <li>گوشی موبایل</li>
+                    <li>لوازم جانبی</li>
+                    <li>شارژر و کابل</li>
+                  </ul>
+                </div>
+                <div class="subcategory" id="cat2">
+                  <h4>کالای دیجیتال</h4>
+                  <ul>
+                    <li>لپ‌تاپ</li>
+                    <li>تبلت</li>
+                    <li>دوربین</li>
+                  </ul>
+                </div>
+                <div class="subcategory" id="cat3">
+                  <h4>خانه و آشپزخانه</h4>
+                  <ul>
+                    <li>ظروف</li>
+                    <li>یخچال</li>
+                    <li>ماشین لباسشویی</li>
+                  </ul>
+                </div>
+                <div class="subcategory" id="cat4">
+                  <h4>لوازم خانگی برقی</h4>
+                  <ul>
+                    <li>جاروبرقی</li>
+                    <li>مایکروویو</li>
+                  </ul>
+                </div>
+                <div class="subcategory" id="cat5">
+                  <h4>آرایشی و بهداشتی</h4>
+                  <ul>
+                    <li>کرم صورت</li>
+                    <li>لوازم آرایش</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+                        
+          <li><a href="#"><i class="material-icons">flash_on</i>شگفت‌انگیزها</a></li>
+          <li><a href="#"><i class="material-icons">shopping_cart</i>سوپرمارکت</a></li>
+          <li><a href="#"><i class="material-icons">monetization_on</i>طلای دیجیتال</a></li>
+          <li><a href="#"><i class="material-icons">whatshot</i>پرفروش‌ترین‌ها</a></li>
+          <li><a href="#"><i class="material-icons">cached</i>خرید کالای کارکرده</a></li>
+          <li><a href="#"><i class="material-icons">help</i>سوالی دارید؟</a></li>
+          <li><a href="#"><i class="material-icons">store</i>در دیجی‌کالا بفروشید!</a></li>
+        </ul>
+    </nav>
+    
+    
+      <section class="stories">
+        <div class="story-item" onclick="showStory('https:/static.cdn.asset.aparat.com/avt/44244463_15s.mp4')">
+          <div class="story-border">
+            <img src="https://images.interactify.live/1f3254dcd9ba400a94f142a9cbc1fd1e.png?width=115" alt="" />
+          </div>
+          <span class="story-name">عطر بهاری</span>
+        </div>
+
+        <div class="story-item" onclick="showStory('story1.jpg')">
+          <div class="story-border">
+            <img src="https://dkstatics-public.digikala.com/digikala-content-x-post-media/0b53d4857aae2dde2e789e958cd27faeba32ca2f_1743365770.jpg?x-oss-process=image/resize,m_fill,h_115,w_115" alt="" />
+          </div>
+          <span class="story-name">بادی اسپلش</span>
+        </div>
+        <div class="story-item" onclick="showStory('story1.jpg')">
+          <div class="story-border">
+            <img src="https://dkstatics-public.digikala.com/digikala-content-x-post-media/ddb8cf2f97e4a72f302a1ede044ed1927ba40dc7_1743961191.jpg?x-oss-process=image/resize,m_fill,h_115,w_115" alt="" />
+          </div>
+          <span class="story-name">خیلی کاربردیه</span>
+        </div>
+
+        <div class="story-item" onclick="showStory('https:/static.cdn.asset.aparat.com/avt/44339431_15s.mp4')">
+          <div class="story-border">
+            <img src="https://images.interactify.live/9cc6f9db888b4978983e2bf2a8e05ead.jpeg?width=115" alt="" />
+          </div>
+          <span class="story-name">مشاوره و خرید بردگیم</span>
+        </div>
+
+        <div class="story-item" onclick="showStory('story1.jpg')">
+          <div class="story-border">
+            <img src="https://images.interactify.live/cdbeedef5ace4815a3279afa4ad16555.jpeg?width=115" alt="" />
+          </div>
+          <span class="story-name">پیشنهاد موبایل</span>
+        </div>
+
+        <div class="story-item" onclick="showStory('story1.jpg')">
+          <div class="story-border">
+            <img src="https://dkstatics-public.digikala.com/digikala-content-x-post-media/ef2dc67a7a4fd5d385dad453f0ec33d8e1e2419b_1744226756.jpg?x-oss-process=image/resize,m_fill,h_115,w_115" alt="" />
+          </div>
+          <span class="story-name">ژل ضدچروک </span>
+        </div>
+
+        <div class="story-item" onclick="showStory('story1.jpg')">
+          <div class="story-border">
+            <img src="https://dkstatics-public.digikala.com/digikala-content-x-post-media/7a6c5234ffcf8b0509b61fc1e73b06455ee4fd13_1743828513.jpg?x-oss-process=image/resize,m_fill,h_115,w_115" alt="" />
+          </div>
+          <span class="story-name">مینی فرز ارزان</span>
+        </div>
+
+        <div class="story-item" onclick="showStory('story1.jpg')">
+          <div class="story-border">
+            <img src="https://images.interactify.live/1f3254dcd9ba400a94f142a9cbc1fd1e.png?width=115" alt="" />
+          </div>
+          <span class="story-name">عطر بهاری</span>
+        </div>
+
+        <div class="story-item" onclick="showStory('story1.jpg')">
+          <div class="story-border">
+            <img src="https://dkstatics-public.digikala.com/digikala-content-x-post-media/0b53d4857aae2dde2e789e958cd27faeba32ca2f_1743365770.jpg?x-oss-process=image/resize,m_fill,h_115,w_115" alt="" />
+          </div>
+          <span class="story-name">بادی اسپلش</span>
+        </div>
+        <div class="story-item" onclick="showStory('story1.jpg')">
+          <div class="story-border">
+            <img src="https://dkstatics-public.digikala.com/digikala-content-x-post-media/ddb8cf2f97e4a72f302a1ede044ed1927ba40dc7_1743961191.jpg?x-oss-process=image/resize,m_fill,h_115,w_115" alt="" />
+          </div>
+          <span class="story-name">خیلی کاربردیه</span>
+        </div>
+
+        <div class="story-item" onclick="showStory('story1.jpg')">
+          <div class="story-border">
+            <img src="https://images.interactify.live/9cc6f9db888b4978983e2bf2a8e05ead.jpeg?width=115" alt="" />
+          </div>
+          <span class="story-name">مشاوره و خرید بردگیم</span>
+        </div>
+
+
+          
+        <!-- ادامه استوری‌ها مشابه همین با عکس و متن متفاوت -->
+      </section>
+      <div id="story-popup" class="story-popup">
+        <div class="overlay-buttons">
+          <div class="button-group">
+            <button class="like-btn" onclick="likeStory()">❤️<span id="like-count">0</span></button>
+            <button class="comment-btn" onclick="commentStory()">💬 <span id="comment-count">0</span></button>
+          </div>
+        </div>
+      
+        <span class="close-btn" onclick="closeStory()">&times;</span>
+        <video id="story-video" controls autoplay muted></video>
+      
+        <div class="progress-bar">
+          <div id="progress"></div>
+        </div>
+      </div>
+      
+      <!-- مودال کامنت -->
+      <div id="comment-modal" class="comment-modal">
+        <div class="comment-content">
+          <span class="close-comment" onclick="closeCommentModal()">&times;</span>
+          <textarea id="comment-input" placeholder="نظر خود را بنویسید..."></textarea>
+          <button onclick="submitComment()">ارسال</button>
+        </div>
+      </div>
+ 
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="https://dkstatics-public.digikala.com/digikala-adservice-banners/c4072a38afde878cb5979d86f0285baecf86078c_1743835005.jpg?x-oss-process=image/quality,q_95/format,webp" alt="بنر ۱"/>
+        </div>
+        <div class="swiper-slide">
+          <img src="https://dkstatics-public.digikala.com/digikala-adservice-banners/0f9b8b4829e8b12e503ff56b00cd2b14227d98db_1742741325.gif?x-oss-process=image/format,webp" alt="بنر ۲"/>
+        </div>
+        <div class="swiper-slide">
+          <img src="https://dkstatics-public.digikala.com/digikala-adservice-banners/108c1ddada7e2ddeb8d14645042940249232d162_1742047884.jpg?x-oss-process=image/quality,q_95/format,webp" alt="بنر ۳"/>
+        </div>
+      </div>
+
+      <!-- دکمه‌های ناوبری سفارشی -->
+      <div class="custom-nav">
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+
+      <!-- دایره‌های پایین -->
+      <div class="swiper-pagination"></div>
+    </div>
+
+    <div class="category-bar">
+      <a href="link1.html" class="category-item">
+        <img src="https://dkstatics-public.digikala.com/digikala-bellatrix/a469bd11155ddaa9fb60a2f560ea8546312c3224_1740999767.png" alt="آیکون ۱">
+        <span>خرید خودرو</span>
+      </a>
+      <a href="link2.html" class="category-item">
+        <img src="https://dkstatics-public.digikala.com/digikala-bellatrix/9a876564ff15c2c8c0b15853a5c79d3bec92eecb_1736348602.png" alt="آیکون ۲">
+        <span>خرید طلای دیجیتال</span>
+      </a>
+      <a href="link3.html" class="category-item">
+        <img src="https://dkstatics-public.digikala.com/digikala-bellatrix/c13bd207cfaf3009e063e010dc4234eef96b1d13_1632518044.png" alt="آیکون ۳">
+        <span>ارسال رایگان</span>
+      </a>
+      <a href="link3.html" class="category-item">
+        <img src="https://dkstatics-public.digikala.com/digikala-bellatrix/1da87a6559fd40efe1bc1859666fb8bc64e5c78d_1744786841.png" alt="آیکون ۳">
+        <span>تجهیزات گیمینگ</span>
+      </a>
+      <a href="link3.html" class="category-item">
+        <img src="https://dkstatics-public.digikala.com/digikala-bellatrix/cc90a533986d6672b68f1f38c8683ef94d74c497_1727699529.png" alt="آیکون ۳">
+        <span>تخفیف موبایل کارکرده</span>
+      </a>
+      <a href="link3.html" class="category-item">
+        <img src="https://dkstatics-public.digikala.com/digikala-bellatrix/e4de6f360fcda4f501f21419ba40a100460740cd_1733129128.png" alt="آیکون ۳">
+        <span>4 قسطه</span>
+      </a>
+      <a href="link3.html" class="category-item">
+        <img src="https://dkstatics-public.digikala.com/digikala-bellatrix/7493e66e491c18d699274a48a53a9dfcb8aa2e93_1717230600.png" alt="آیکون ۳">
+        <span>شگفت فروشگاه حضوری</span>
+      </a>
+      <a href="link3.html" class="category-item">
+        <img src="https://dkstatics-public.digikala.com/digikala-bellatrix/b9f37d8283afd3a309e30756a38c3f879453262a_1734768282.png" alt="آیکون ۳">
+        <span>تخفیف بومی محلی</span>
+      </a>
+      <a href="link3.html" class="category-item">
+        <img src="https://dkstatics-public.digikala.com/digikala-bellatrix/f07a9ba239b949253d97e6c3d5af3888ef76e17b_1733054681.jpg" alt="آیکون ۳">
+        <span>دیجی استایل</span>
+      </a>
+      <!-- دسته‌بندی‌های دیگر -->
+      <div class="category-item more-container">
+        <img src="https://icon-library.com/images/and-more-icon/and-more-icon-16.jpg" onclick="toggleMore()">
+        <button class="more-btn" onclick="openModal()">بیشتر</button>
+      
+<!-- پنجره مودال -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <div class="modal-header">
+      <div class="title">
+        <img src="https://images.seeklogo.com/logo-png/48/1/digikala-logo-png_seeklogo-480101.png" alt="logo" class="popup-logo" alt="logo">
+        خدمات دیجی‌کالا
+      </div>
+      <button class="close-btn" onclick="closeModal()">×</button>
+    </div>
+
+    <!-- دسته‌بندی‌های دایره‌ای -->
+    <div class="circle-categories">
+      <div class="circle-item">
+        <img src="https://dkstatics-public.digikala.com/digikala-bellatrix/4bb0b7006012e541a6a4002242d1bfe863296e4f_1713545982.png" alt="">
+        حراج سرماه
+      </div>
+      <div class="circle-item">
+        <img src="https://dkstatics-public.digikala.com/digikala-bellatrix/c13bd207cfaf3009e063e010dc4234eef96b1d13_1632518044.png" alt="">
+        ارسال رایگان
+      </div>
+
+      <div class="circle-item">
+        <img src="https://dkstatics-public.digikala.com/digikala-bellatrix/33ed3240e53d76c605ac9a0ba359be2a560089fb_1727769445.png" alt="">
+        کارت هدیه
+      </div>
+      
+      <div class="circle-item">
+        <img src="https://dkstatics-public.digikala.com/digikala-bellatrix/cc90a533986d6672b68f1f38c8683ef94d74c497_1727699529.png" alt="">
+        تخفیف موبایل کارکرده
+      </div>
+      
+      <div class="circle-item">
+        <img src="https://dkstatics-public.digikala.com/digikala-bellatrix/da4c6cf252d1e649aaf736a7e7be9ccd6bf50130_1727769514.png" alt="">
+        دیجی کلاب
+      </div>
+      
+      <!-- بقیه دسته‌ها رو هم می‌تونی اضافه کنی -->
+    </div>
+
+    <!-- بخش سرویس‌های گروه دیجی‌کالا -->
+    <div class="section-title">سرویس‌های گروه دیجی‌کالا</div>
+    <div class="services-grid">
+
+      <a href="#" class="service-card">
+        <img class="icon" src="https://dkstatics-public.digikala.com/digikala-bellatrix/9a876564ff15c2c8c0b15853a5c79d3bec92eecb_1736348602.png" alt="">
+        <div class="service-content">
+          <div class="service-title">خرید طلای دیجیتال</div>
+          <div class="service-desc">سرمایه‌گذاری آسان و مطمئن</div>
+        </div>
+        <div class="arrow"> ← </div>
+      </a>
+
+      <a href="#" class="service-card">
+        <img class="icon" src="https://dkstatics-public.digikala.com/digikala-bellatrix/e4de6f360fcda4f501f21419ba40a100460740cd_1733129128.png" alt="">
+        <div class="service-content">
+          <div class="service-title">۴ قسطه</div>
+          <div class="service-desc">خرید قسطی لوازم دیجیتال</div>
+        </div>
+        <div class="arrow">←</div>
+      </a>
+      
+      <a href="#" class="service-card">
+        <img class="icon" src="https://dkstatics-public.digikala.com/digikala-bellatrix/ad71870b0b05cfac1cf4f4b951ac76230bd638e4_1709020100.png" alt="">
+        <div class="service-content">
+          <div class="service-title">دیحجی کالا بیزینس</div>
+          <div class="service-desc">خرید عمده و سازمانی تجهیزات </div>
+        </div>
+        <div class="arrow">←</div>
+      </a>
+
+      <a href="#" class="service-card">
+        <img class="icon" src="https://dkstatics-public.digikala.com/digikala-bellatrix/7493e66e491c18d699274a48a53a9dfcb8aa2e93_1717230600.png" alt="">
+        <div class="service-content">
+          <div class="service-title">شگفتانه خرید حضوری </div>
+          <div class="service-desc"></div>
+        </div>
+        <div class="arrow">←</div>
+      </a>
+
+      <a href="#" class="service-card">
+        <img class="icon" src="https://dkstatics-public.digikala.com/digikala-bellatrix/934a12850c05efdec1969aff883d107cc600a7b3_1648896993.png" alt="">
+        <div class="service-content">
+          <div class="service-title">پیندو</div>
+          <div class="service-desc">ثبت اگهی  برای فروش و خرید</div>
+        </div>
+        <div class="arrow">←</div>
+      </a>
+
+      <a href="#" class="service-card">
+        <img class="icon" src="https://dkstatics-public.digikala.com/digikala-bellatrix/3e870ff8c78bd76061a920c29e346027809817f8_1648896950.png" alt="">
+        <div class="service-content">
+          <div class="service-title">فیدیبو</div>
+          <div class="service-desc">خرید کتاب انلاین</div>
+        </div>
+        <div class="arrow">←</div>
+      </a>
+
+      <!-- می‌تونی آیتم‌های بیشتر اضافه کنی -->
+
+    </div>
+  </div>
+</div>
+
+
+
+      </div>
+     <!-- 
+      <div class="category-item more-container">
+        <img src="https://icon-library.com/images/and-more-icon/and-more-icon-16.jpg" onclick="toggleMore()">
+        <span>بیشتر</span>
+        <div class="more-popup-overlay" id="morePopup">
+          <div class="more-popup">
+            <div class="more-popup-header">
+              <img src="https://images.seeklogo.com/logo-png/48/1/digikala-logo-png_seeklogo-480101.png" alt="logo" class="popup-logo">
+              <h2>خدمات دیجی‌کالا</h2>
+              <span class="close-btn" onclick="toggleMore()">×</span>
+            </div>
+            <div class="popup-scroll">
+              <div class="circle-categories" id="circleCategories"></div>
+              <div class="service-section">
+                <h3>سرویس‌های گروه دیجی‌کالا</h3>
+                <div class="rectangle-services" id="serviceItems"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      -->
+    </div>
+
+    <section class="offers">
+      <div class="offers-header">
+        <div class="offer-title">پیشنهاد شگفت‌انگیز</div>
+        <div class="timer" id="timer">08:00:00</div>
+      </div>
+      <div class="offer-box">
+        <div class="offer-list">
+          <div class="offer-item">
+            <img
+              src="https://dkstatics-public.digikala.com/digikala-products/9f58aa1db2e8293175d57b26bec060b96d4f6526_1726389121.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+              alt="گوشی هوشمند"
+            />
+            <p class="product-name"><a href="#">گوشی هوشمند سامسونگ</a></p>
+            <p class="price original-price">12,500,000 تومان</p>
+            <p class="price discounted-price">9,800,000 تومان</p>
+          </div>
+          <div class="offer-item">
+            <img
+              src="https://dkstatics-public.digikala.com/digikala-products/7a5e8bbce6b03768233ff615342b50515e9f1746_1705306396.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+              alt="لپ‌تاپ گیمینگ"
+            />
+            <p class="product-name"><a href="#">لپ‌تاپ گیمینگ ایسوس</a></p>
+            <p class="price original-price">45,000,000 تومان</p>
+            <p class="price discounted-price">38,500,000 تومان</p>
+          </div>
+          <div class="offer-item">
+            <img
+              src="https://dkstatics-public.digikala.com/digikala-products/6f7bab10c3ef2fc6c7caa9efdaf8253485ff6c25_1735580243.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+              alt="هدفون بی‌سیم"
+            />
+            <p class="product-name"><a href="#">هدفون بی‌سیم سونی</a></p>
+            <p class="price original-price">2,700,000 تومان</p>
+            <p class="price discounted-price">2,200,000 تومان</p>
+          </div>
+          <div class="offer-item">
+            <img
+              src="https://dkstatics-public.digikala.com/digikala-products/d5cffe3c0c5ebdd66845cad653cbcde07a5f83cd_1735422028.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+              alt="تلویزیون ۴K"
+            />
+            <p class="product-name"><a href="#">تلویزیون ۴K ال‌جی</a></p>
+            <p class="price original-price">28,000,000 تومان</p>
+            <p class="price discounted-price">24,500,000 تومان</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <div class="banner-row">
+      <div class="banner-item">
+        <img src="https://dkstatics-public.digikala.com/digikala-adservice-banners/03ee60acc464c5bd0f5d152c49f60b4e3da39ecd_1745331761.jpg?x-oss-process=image/quality,q_95/format,webp" alt="Banner 1">
+      </div>
+      <div class="banner-item">
+        <img src="https://dkstatics-public.digikala.com/digikala-adservice-banners/0f8cfb416c3d2a1e93aedcb441d665eaef4c94d1_1745398797.jpg?x-oss-process=image/quality,q_95/format,webp" alt="Banner 2">
+      </div>
+      <div class="banner-item">
+        <img src="https://dkstatics-public.digikala.com/digikala-adservice-banners/9ebf41a844d4564204bf74309964a8a47ed37af5_1745219332.jpg?x-oss-process=image/quality,q_95/format,webp" alt="Banner 3">
+      </div>
+      <div class="banner-item">
+        <img src="https://dkstatics-public.digikala.com/digikala-adservice-banners/6458345d6c93344c94d5090073c55257982741b5_1745398383.gif?x-oss-process=image?x-oss-process=image/format,webp" alt="Banner 4">
+      </div>
+    </div>
+
+    <!--   <section class="best-sellers">
+        <div class="best-sellers-header">پرفروش‌ترین کالاها</div>
+        <div class="best-sellers-box">
+            <div class="best-seller-item">
+                <img src="https://dkstatics-public.digikala.com/digikala-products/11755d73e41ca36779df0adaef9b6b8575df50eb_1661770459.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80" alt="محصول پرفروش ۱">
+                <div class="product-name"><a href="#">کالباس گوشت مهنیا</a></div>
+            </div>
+            <div class="best-seller-item">
+                <img src="https://dkstatics-public.digikala.com/digikala-products/4bc080993af2f26c76e94fe7907ddef881f2b9c6_1609743727.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80" alt="محصول پرفروش ۲">
+                <div class="product-name"><a href="#">اب معدنی هیوا</a></div>
+            </div>
+        </div>
+    </section>
+-->
+    <section class="bestsellers">
+      <div class="bestsellers-header">
+        <div class="flex ml-2">
+          <svg
+            style="width: 24px; height: 24px; fill: var(--color-icon-warning)"
+          >
+            <use xlink:href="#searchTrend"></use>
+          </svg>
+        </div>
+        <h2>پرفروش‌ترین کالاها</h2>
+        <a href="#" class="view-all">مشاهده همه</a>
+      </div>
+      <div class="bestsellers-list">
+        <div class="bestseller-item">
+          <span class="rank">۱</span>
+          <img
+            src="https://dkstatics-public.digikala.com/digikala-products/11755d73e41ca36779df0adaef9b6b8575df50eb_1661770459.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+            alt="کالا ۱"
+          />
+          <a href="#">کالباس گوشت مهیا</a>
+        </div>
+        <div class="bestseller-item">
+          <span class="rank">۲</span>
+          <img
+            src="https://dkstatics-public.digikala.com/digikala-products/121654059.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+            alt="کالا ۲"
+          />
+          <a href="#">پنیر فتادوشه هراز</a>
+        </div>
+        <div class="bestseller-item">
+          <span class="rank">۳</span>
+          <img
+            src="https://dkstatics-public.digikala.com/digikala-products/5ebff2c3d43e205ce00a9642afb3253f6245f578_1730877430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+            alt="کالا ۳"
+          />
+          <a href="#">رب چین چین</a>
+        </div>
+        <div class="bestseller-item">
+          <span class="rank">۴</span>
+          <img
+            src="https://dkstatics-public.digikala.com/digikala-products/4bc080993af2f26c76e94fe7907ddef881f2b9c6_1609743727.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+            alt="کالا ۴"
+          />
+          <a href="#">اب معدنی هیوا</a>
+        </div>
+        <div class="bestseller-item">
+          <span class="rank">۵</span>
+          <img
+            src="https://dkstatics-public.digikala.com/digikala-products/18f01a1690f6540dba1b143127c100f8dee0f84e_1638864255.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+            alt="کالا ۵"
+          />
+          <a href="#">برنج هاشمی</a>
+        </div>
+        <div class="bestseller-item">
+          <span class="rank">۶</span>
+          <img
+            src="https://dkstatics-public.digikala.com/digikala-products/74712a4fffa7b09198409ea66827b3b802f73e4b_1637577703.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+            alt="کالا ۶"
+          />
+          <a href="#">خامه هراز</a>
+        </div>
+      </div>
+    </section>
+<!--
+    <section class="banners four-banners">
+        <div class="banner-container">
+          <div class="banner">
+            <img
+              class="w-full h-full styles_Banner__image__C8h94 inline-block"
+              src="https://dkstatics-public.digikala.com/digikala-adservice-banners/aa66a81c2322663c632704726253b212754bc76d_1743835750.jpg?x-oss-process=image/quality,q_95/format,webp"
+              alt="پارتنرشیپ-گلها"
+              title="پارتنرشیپ-گلها"
+            />
+          </div>
+          <div class="banner">
+            <img
+              class="w-full h-full styles_Banner__image__C8h94 inline-block"
+              src="https://dkstatics-public.digikala.com/digikala-adservice-banners/733d07b3cd9856aff51cc595823418fd5ee8c757_1743839415.gif?x-oss-process=image?x-oss-process=image/format,webp"
+              alt="پاتنرشیپ-فابیوس"
+              title="پاتنرشیپ-فابیوس"
+              
+            />
+            <div class="banner">
+                <img
+                  class="w-full h-full styles_Banner__image__C8h94 inline-block"
+                  src="https://dkstatics-public.digikala.com/digikala-adservice-banners/e6ba265e1b8a3ce20d01e3179da526009078565e_1743838581.jpg?x-oss-process=image/quality,q_95/format,webp"
+                  alt="پاتنرشیپ-فابیوس"
+                  title="پاتنرشیپ-فابیوس"
+                  
+                />
+          </div>
+          <div class="banner">
+            <img
+              class="w-full h-full styles_Banner__image__C8h94 inline-block"
+              src="https://dkstatics-public.digikala.com/digikala-adservice-banners/06f9494ab21ed3542e202701044ba01edc9c6cdd_1743842291.jpg?x-oss-process=image/quality,q_95/format,webp"
+              alt="پاتنرشیپ-فابیوس"
+              title="پاتنرشیپ-فابیوس"
+             />
+        </div>
+      </section>
+    -->
+    <section class="category-section">
+      <h2>خرید بر اساس دسته‌بندی</h2>
+      <div class="category-scroll-wrapper">
+        <div class="category-scroll">
+          <div class="category-card">
+            <img
+              src="https://dkstatics-public.digikala.com/digikala-mega-menu/09a98a13c782e12a245930b4515d243b17734a33_1740299441.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80"
+              alt="موبایل"
+            />
+            <p>موبایل</p>
+          </div>
+          <div class="category-card">
+            <img
+              src="https://dkstatics-public.digikala.com/digikala-mega-menu/151ec29bae111afd3b6a0e71cec5c4c26f1c3014_1740299456.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80"
+              alt="کالای دیجیتال"
+            />
+            <p>کالای دیجیتال</p>
+          </div>
+          <div class="category-card">
+            <img
+              src="https://dkstatics-public.digikala.com/digikala-mega-menu/8a042388b93c5116604f35092a1fb35f8f0756be_1740299467.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80"
+              alt="خانه و آشپزخانه"
+            />
+            <p>خانه و آشپزخانه</p>
+          </div>
+          <div class="category-card">
+            <img
+              src="https://dkstatics-public.digikala.com/digikala-mega-menu/d825f64f509cd5067a9022528c465e8ca705f60d_1740299511.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80"
+              alt="کالای دیجیتال"
+            />
+            <p>لوازم خانگی برقی</p>
+          </div>
+          <div class="category-card">
+            <img
+              src="https://dkstatics-public.digikala.com/digikala-mega-menu/b196bbdea97f57bfac02dc1666d7401b16ee4bcb_1740299482.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80"
+              alt="کالای دیجیتال"
+            />
+            <p>ارایشی بهداشتی</p>
+          </div>
+          <div class="category-card">
+            <img
+              src="https://dkstatics-public.digikala.com/digikala-mega-menu/03552aa1293fec9f43477814ca62afdacdac18e3_1740299496.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80"
+              alt="کالای دیجیتال"
+            />
+            <p>خودرو وموتورسیکلت</p>
+          </div>
+          <div class="category-card">
+            <img
+              src="https://dkstatics-public.digikala.com/digikala-mega-menu/fb6303218362cd2c48b40fef5da89ad33a5c04d7_1740299524.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80"
+              alt="کالای دیجیتال"
+            />
+            <p>ابزار آلات</p>
+          </div>
+          <div class="category-card">
+            <img
+              src="https://dkstatics-public.digikala.com/digikala-mega-menu/b3d4eaefebe67ab8d849296ea2e7e113cde8094c_1740299538.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80"
+              alt="کالای دیجیتال"
+            />
+            <p>مد و پوشاک</p>
+          </div>
+          <div class="category-card">
+            <img
+              src="https://dkstatics-public.digikala.com/digikala-mega-menu/78135af4274ad7b7fcdaec7e5912689e5f5db96a_1740299548.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80"
+              alt="کالای دیجیتال"
+            />
+            <p>طلا و نقره</p>
+          </div>
+          <div class="category-card">
+            <img
+              src="https://dkstatics-public.digikala.com/digikala-mega-menu/0cdf9c404e509371c3177a334be948a7e500419c_1740299574.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80"
+              alt="کالای دیجیتال"
+            />
+            <p>کتاب و لوازم تحریر</p>
+          </div>
+          <div class="category-card">
+            <img
+              src="https://dkstatics-public.digikala.com/digikala-mega-menu/deb3f514c62761797eb6a49e1559268b8bce3219_1740299561.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80"
+              alt="کالای دیجیتال"
+            />
+            <p>تجهیزات پزشکی</p>
+          </div>
+          <div class="category-card">
+            <img
+              src="https://dkstatics-public.digikala.com/digikala-mega-menu/4d4582205d0d5045c2bd94c5e910bbb49ae4fd4e_1740299590.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80"
+              alt="کالای دیجیتال"
+            />
+            <p>ورزش و سفر</p>
+          </div>
+          <div class="category-card">
+            <img
+              src="https://dkstatics-public.digikala.com/digikala-mega-menu/7adb0cc6edc18a6d04b9ba3bdd424b1bcce47848_1740299618.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80"
+              alt="کالای دیجیتال"
+            />
+            <p>کالای خوراکی</p>
+          </div>
+          <div class="category-card">
+            <img
+              src="https://dkstatics-public.digikala.com/digikala-mega-menu/6f5284dccdb280616bbfe58533ecc483de4639af_1740299648.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80"
+              alt="کالای دیجیتال"
+            />
+            <p>اسباب بازی کودک</p>
+          </div>
+          <div class="category-card">
+            <img
+              src="https://dkstatics-public.digikala.com/digikala-mega-menu/9a4dfac524f8a865f9f69e38d5434fa69fe63e3b_1740299663.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80"
+              alt="کالای دیجیتال"
+            />
+            <p>محصولات بومی و محلی</p>
+          </div>
+          <div class="category-card">
+            <img
+              src="https://dkstatics-public.digikala.com/digikala-mega-menu/29b1e4b2aa0e42aaa361228f8d0402910c949b14_1740299704.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80"
+              alt="کالای دیجیتال"
+            />
+            <p>کالای کارکرده</p>
+          </div>
+        </div>
+        <!-- بقیه موارد هم به همین صورت اضافه کن -->
+      </div>
+    </section>
+
+    <section class="banners two-banners">
+      <div class="banner-row">
+        <div class="banner-item">
+          <img src="https://dkstatics-public.digikala.com/digikala-adservice-banners/7b5b9b8e19e407f4df329cef5ef2b35700ce7144_1745668962.jpg?x-oss-process=image/quality,q_95/format,webp" alt="Banner 1">
+        </div>
+        <div class="banner-item">
+          <img src="https://dkstatics-public.digikala.com/digikala-adservice-banners/bf6d41c39da335ea5e560b4512f5a9c5bdbf4423_1742028056.jpg?x-oss-process=image/quality,q_95/format,webp" alt="Banner 2">
+        </div>
+      </div>
+    </section>
+    
+
+    <section class="brands-section">
+      <h2>محبوب‌ترین برندها</h2>
+      <div class="brands-box">
+        <a href="https://brandlink1.com" target="_blank">
+          <img src="https://dkstatics-public.digikala.com/digikala-brands/2c36ceb629598fa31b9b321fcd4e47773bd93ef7_1649498016.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80" alt="برند ۱" />
+        </a>
+        <a href="https://brandlink2.com" target="_blank">
+          <img src="https://dkstatics-public.digikala.com/digikala-brands/7d615272ba7fc5dd708195ae858e2971de86a06f_1649498033.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80" alt="برند ۲" />
+        </a>
+        <a href="https://brandlink3.com" target="_blank">
+          <img src="https://dkstatics-public.digikala.com/digikala-brands/9f5727fd7c13dc4b10c879a1865d77bc1fb333ce_1705308969.jpg?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80" alt="برند ۳" />
+        </a>
+        <a href="https://brandlink3.com" target="_blank">
+            <img src="https://dkstatics-public.digikala.com/digikala-brands/af664f0bcf9bc412b741c618e6e52fc2d090198f_1619269008.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80" alt="برند ۳" />
+          </a>
+        <a href="https://brandlink3.com" target="_blank">
+            <img src="https://dkstatics-public.digikala.com/digikala-brands/5a10ae95eb42fc96906c8062563b28062668d418_1722238640.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80" alt="برند ۳" />
+        </a>
+        <a href="https://brandlink3.com" target="_blank">
+            <img src="https://dkstatics-public.digikala.com/digikala-brands/3f0e8a262651232007912c06d7cd69f7d9b4bfa4_1662306119.jpg?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80" alt="برند ۳" />
+        </a>
+        <a href="https://brandlink3.com" target="_blank">
+            <img src="https://dkstatics-public.digikala.com/digikala-brands/d23e8875d5f7a9735e433f1fd86a1513902efc8b_1604470597.jpg?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80" alt="برند ۳" />
+        </a>
+        <a href="https://brandlink3.com" target="_blank">
+            <img src="https://dkstatics-public.digikala.com/digikala-brands/960dc4b74e21a9d33d594a161386179b26b3a68a_1606823783.png?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80" alt="برند ۳" />
+        </a>
+        <a href="https://brandlink3.com" target="_blank">
+            <img src="https://dkstatics-public.digikala.com/digikala-brands/e44886020b773202d6d431e2fef2f3bd8bd3bc7f_1737817444.jpg?x-oss-process=image/resize,m_lfit,h_160,w_160/quality,q_80" alt="برند ۳" />
+        </a>
+
+        <!-- ادامه برندها -->
+      </div>
+    </section>
+
+    <section class="suggest-section">
+        <div class="suggest-box">
+          <h3 class="suggest-title">گوشی موبایل</h3>
+          <p class="suggest-subtitle">براساس سلیقه شما</p>
+          <div class="suggest-images">
+            <a href="#"><img src="https://dkstatics-public.digikala.com/digikala-products/5af568b4909435c6a215ad5e728e902db234b673_1736597759.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80" alt="phone1"></a>
+            <a href="#"><img src="https://dkstatics-public.digikala.com/digikala-products/5a702e9e6ce8868669fa2e66aedc1cf8252f1c30_1737877500.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80" alt="phone2"></a>
+            <a href="#"><img src="https://dkstatics-public.digikala.com/digikala-products/29b01d491fe5cf85d3294a12f22423a6de22872f_1744018891.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80" alt="phone3"></a>
+            <a href="#"><img src="https://dkstatics-public.digikala.com/digikala-products/2dcd9fb26e12e34865fcf4930e20a3fe7051746d_1739260008.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80" alt="phone4"></a>
+          </div>
+          <a href="#" class="view-more">مشاهده &gt;</a>
+        </div>
+      
+        <div class="suggest-box">
+          <h3 class="suggest-title">هدفون، هدست و هندزفری</h3>
+          <p class="suggest-subtitle">براساس سلیقه شما</p>
+          <div class="suggest-images">
+            <a href="#"><img src="https://dkstatics-public.digikala.com/digikala-products/2702ee2fd04fc82dd6d3dcbeecc7252a7c801325_1743691073.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80" alt="headset1"></a>
+            <a href="#"><img src="https://dkstatics-public.digikala.com/digikala-products/04a8ef0d559f51fdcbb30ca91951843d1430fe27_1730363663.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80" alt="headset2"></a>
+            <a href="#"><img src="https://dkstatics-public.digikala.com/digikala-products/d67e3b04a481f5f5a8c2098a27a7eaccc3f1fe53_1730379094.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80" alt="headset3"></a>
+            <a href="#"><img src="https://dkstatics-public.digikala.com/digikala-products/f9f3b27de12f2a6da90494149e39f148e1963e21_1655498866.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80" alt="headset4"></a>
+          </div>
+          <a href="#" class="view-more">مشاهده &gt;</a>
+        </div>
+      
+        <div class="suggest-box">
+          <h3 class="suggest-title">کیف و کاور گوشی</h3>
+          <p class="suggest-subtitle">براساس سلیقه شما</p>
+          <div class="suggest-images">
+            <a href="#"><img src="https://dkstatics-public.digikala.com/digikala-products/81f72ce966effc210227f86f2e0bc4e806fd5bba_1634639303.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80" alt="case1"></a>
+            <a href="#"><img src="https://dkstatics-public.digikala.com/digikala-products/c089a5856268d1cfcd27de10aab861c533184438_1731503836.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80" alt="case2"></a>
+            <a href="#"><img src="https://dkstatics-public.digikala.com/digikala-products/799b81edcd5ef3684e29ec7f69a662a4503b4871_1739859555.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80" alt="case3"></a>
+            <a href="#"><img src="https://dkstatics-public.digikala.com/digikala-products/60330776b22db0e15c039294573e2b4d30319fc0_1699290204.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80" alt="case4"></a>
+          </div>
+          <a href="#" class="view-more">مشاهده &gt;</a>
+        </div>
+      
+        <div class="suggest-box">
+          <h3 class="suggest-title">ساعت هوشمند</h3>
+          <p class="suggest-subtitle">براساس سلیقه شما</p>
+          <div class="suggest-images">
+            <a href="#"><img src="https://dkstatics-public.digikala.com/digikala-products/2634974.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80" alt="watch1"></a>
+            <a href="#"><img src="https://dkstatics-public.digikala.com/digikala-products/8d56bc4dbdf6e7c9cccfcfc5d427777694550585_1726350175.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80" alt="watch2"></a>
+            <a href="#"><img src="https://dkstatics-public.digikala.com/digikala-products/1569503.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80" alt="watch3"></a>
+            <a href="#"><img src="https://dkstatics-public.digikala.com/digikala-products/07031fe5b0c91cd5eed68939258969858ee48b24_1727604395.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80" alt="watch4"></a>
+          </div>
+          <a href="#" class="view-more">مشاهده &gt;</a>
+        </div>
+      </section>
+
+    
+<section class="p-4 bg-white">
+  <div class="flex  justify-center  items-center gap-2 mb-4">
+    <h2 class="text-lg font-bold text-gray-800">منتخب محصولات تخفیف و حراج</h2>
+    <span class="bg-red-600 text-white text-xs px-2 py-0.5 rounded-full">٪</span>
+  </div>
+
+  <!-- ردیف اول -->
+  <div class="grid grid-cols-6 gap-4 border-t border-gray-200 pt-4">
+    <!-- محصول نمونه -->
+    <a href="#" class="text-center">
+      <img src="https://dkstatics-public.digikala.com/digikala-products/3348cb6579496b4503eb79824429ead5bef076ee_1731743979.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80" alt="product" class="mx-auto mb-2 w-24 h-24 object-contain" />
+      <div class="text-xs text-gray-400 line-through">۳,۵۰۰,۰۰۰ تومان</div>
+      <div class="text-sm font-semibold text-gray-800">۲,۹۰۰,۰۰۰ تومان</div>
+      <div class="mt-1">
+        <span class="inline-block bg-red-600 text-white text-xs px-2 py-0.5 rounded-full">٪۱۷</span>
+      </div>
+    </a>
+    <a href="#" class="text-center">
+      <img src="https://dkstatics-public.digikala.com/digikala-products/706ee26c939cdda9da34803d70faf29e451c89b5_1744305148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80" alt="product" class="mx-auto mb-2 w-24 h-24 object-contain" />
+      <div class="text-xs text-gray-400 line-through">۳,۵۰۰,۰۰۰ تومان</div>
+      <div class="text-sm font-semibold text-gray-800">۲,۹۰۰,۰۰۰ تومان</div>
+      <div class="mt-1">
+        <span class="inline-block bg-red-600 text-white text-xs px-2 py-0.5 rounded-full">٪۱۷</span>
+      </div>
+    </a>
+    <a href="#" class="text-center">
+      <img src="https://dkstatics-public.digikala.com/digikala-products/3348cb6579496b4503eb79824429ead5bef076ee_1731743979.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80" alt="product" class="mx-auto mb-2 w-24 h-24 object-contain" />
+      <div class="text-xs text-gray-400 line-through">۳,۵۰۰,۰۰۰ تومان</div>
+      <div class="text-sm font-semibold text-gray-800">۲,۹۰۰,۰۰۰ تومان</div>
+      <div class="mt-1">
+        <span class="inline-block bg-red-600 text-white text-xs px-2 py-0.5 rounded-full">٪۱۷</span>
+      </div>
+    </a>
+    <a href="#" class="text-center">
+      <img src="https://dkstatics-public.digikala.com/digikala-products/6e31f3e002a73d594764c324c1a4274c0c125550_1743851617.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80" alt="product" class="mx-auto mb-2 w-24 h-24 object-contain" />
+      <div class="text-xs text-gray-400 line-through">۳,۵۰۰,۰۰۰ تومان</div>
+      <div class="text-sm font-semibold text-gray-800">۲,۹۰۰,۰۰۰ تومان</div>
+      <div class="mt-1">
+        <span class="inline-block bg-red-600 text-white text-xs px-2 py-0.5 rounded-full">٪۱۷</span>
+      </div>
+    </a>
+    <a href="#" class="text-center">
+      <img src="https://dkstatics-public.digikala.com/digikala-products/706ee26c939cdda9da34803d70faf29e451c89b5_1744305148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80" alt="product" class="mx-auto mb-2 w-24 h-24 object-contain" />
+      <div class="text-xs text-gray-400 line-through">۳,۵۰۰,۰۰۰ تومان</div>
+      <div class="text-sm font-semibold text-gray-800">۲,۹۰۰,۰۰۰ تومان</div>
+      <div class="mt-1">
+        <span class="inline-block bg-red-600 text-white text-xs px-2 py-0.5 rounded-full">٪۱۷</span>
+      </div>
+    </a>
+    <a href="#" class="text-center">
+      <img src="https://dkstatics-public.digikala.com/digikala-products/f902dd643285125179e58aed59cb53cc0ac77a5b_1744134676.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80" alt="product" class="mx-auto mb-2 w-24 h-24 object-contain" />
+      <div class="text-xs text-gray-400 line-through">335000 تومان</div>
+      <div class="text-sm font-semibold text-gray-800">290000 تومان</div>
+      <div class="mt-1">
+        <span class="inline-block bg-red-600 text-white text-xs px-2 py-0.5 rounded-full">٪۱۷</span>
+      </div>
+    </a>
+    <!-- تکرار 5 محصول دیگر در این ردیف -->
+  </div>
+
+  <!-- ردیف دوم -->
+  <div class="grid grid-cols-6 gap-4 border-t border-gray-200 pt-4 mt-4">
+    <a href="#" class="text-center">
+      <img src="https://dkstatics-public.digikala.com/digikala-products/f902dd643285125179e58aed59cb53cc0ac77a5b_1744134676.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80" alt="product" class="mx-auto mb-2 w-24 h-24 object-contain" />
+      <div class="text-xs text-gray-400 line-through">335000 تومان</div>
+      <div class="text-sm font-semibold text-gray-800">290000 تومان</div>
+      <div class="mt-1">
+        <span class="inline-block bg-red-600 text-white text-xs px-2 py-0.5 rounded-full">٪22</span>
+      </div>
+    </a>
+    <a href="#" class="text-center">
+      <img src="https://dkstatics-public.digikala.com/digikala-products/706ee26c939cdda9da34803d70faf29e451c89b5_1744305148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80" alt="product" class="mx-auto mb-2 w-24 h-24 object-contain" />
+      <div class="text-xs text-gray-400 line-through">۳,۵۰۰,۰۰۰ تومان</div>
+      <div class="text-sm font-semibold text-gray-800">۲,۹۰۰,۰۰۰ تومان</div>
+      <div class="mt-1">
+        <span class="inline-block bg-red-600 text-white text-xs px-2 py-0.5 rounded-full">٪۱۷</span>
+      </div>
+    </a>
+    <a href="#" class="text-center">
+      <img src="https://dkstatics-public.digikala.com/digikala-products/3348cb6579496b4503eb79824429ead5bef076ee_1731743979.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80" alt="product" class="mx-auto mb-2 w-24 h-24 object-contain" />
+      <div class="text-xs text-gray-400 line-through">۳,۵۰۰,۰۰۰ تومان</div>
+      <div class="text-sm font-semibold text-gray-800">۲,۹۰۰,۰۰۰ تومان</div>
+      <div class="mt-1">
+        <span class="inline-block bg-red-600 text-white text-xs px-2 py-0.5 rounded-full">٪۱۷</span>
+      </div>
+    </a>
+    <a href="#" class="text-center">
+      <img src="https://dkstatics-public.digikala.com/digikala-products/6e31f3e002a73d594764c324c1a4274c0c125550_1743851617.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80" alt="product" class="mx-auto mb-2 w-24 h-24 object-contain" />
+      <div class="text-xs text-gray-400 line-through">۳,۵۰۰,۰۰۰ تومان</div>
+      <div class="text-sm font-semibold text-gray-800">۲,۹۰۰,۰۰۰ تومان</div>
+      <div class="mt-1">
+        <span class="inline-block bg-red-600 text-white text-xs px-2 py-0.5 rounded-full">٪۱۷</span>
+      </div>
+    </a>
+    <a href="#" class="text-center">
+      <img src="https://dkstatics-public.digikala.com/digikala-products/706ee26c939cdda9da34803d70faf29e451c89b5_1744305148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80" alt="product" class="mx-auto mb-2 w-24 h-24 object-contain" />
+      <div class="text-xs text-gray-400 line-through">۳,۵۰۰,۰۰۰ تومان</div>
+      <div class="text-sm font-semibold text-gray-800">۲,۹۰۰,۰۰۰ تومان</div>
+      <div class="mt-1">
+        <span class="inline-block bg-red-600 text-white text-xs px-2 py-0.5 rounded-full">٪۱۷</span>
+      </div>
+    </a>
+    <a href="#" class="text-center">
+      <img src="https://dkstatics-public.digikala.com/digikala-products/f902dd643285125179e58aed59cb53cc0ac77a5b_1744134676.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80" alt="product" class="mx-auto mb-2 w-24 h-24 object-contain" />
+      <div class="text-xs text-gray-400 line-through">335000 تومان</div>
+      <div class="text-sm font-semibold text-gray-800">290000 تومان</div>
+      <div class="mt-1">
+        <span class="inline-block bg-red-600 text-white text-xs px-2 py-0.5 rounded-full">٪۱۷</span>
+      </div>
+    </a>
+    <!-- 6 محصول دیگر -->
+  </div>
+
+  <!-- ردیف سوم -->
+  <div class="grid grid-cols-6 gap-4 border-t border-gray-200 pt-4 mt-4">
+    <a href="#" class="text-center">
+      <img src="https://dkstatics-public.digikala.com/digikala-products/f902dd643285125179e58aed59cb53cc0ac77a5b_1744134676.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80" alt="product" class="mx-auto mb-2 w-24 h-24 object-contain" />
+      <div class="text-xs text-gray-400 line-through">335000 تومان</div>
+      <div class="text-sm font-semibold text-gray-800">290000 تومان</div>
+      <div class="mt-1">
+        <span class="inline-block bg-red-600 text-white text-xs px-2 py-0.5 rounded-full">٪22</span>
+      </div>
+    </a>
+    <a href="#" class="text-center">
+      <img src="https://dkstatics-public.digikala.com/digikala-products/706ee26c939cdda9da34803d70faf29e451c89b5_1744305148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80" alt="product" class="mx-auto mb-2 w-24 h-24 object-contain" />
+      <div class="text-xs text-gray-400 line-through">۳,۵۰۰,۰۰۰ تومان</div>
+      <div class="text-sm font-semibold text-gray-800">۲,۹۰۰,۰۰۰ تومان</div>
+      <div class="mt-1">
+        <span class="inline-block bg-red-600 text-white text-xs px-2 py-0.5 rounded-full">٪۱۷</span>
+      </div>
+    </a>
+    <a href="#" class="text-center">
+      <img src="https://dkstatics-public.digikala.com/digikala-products/3348cb6579496b4503eb79824429ead5bef076ee_1731743979.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80" alt="product" class="mx-auto mb-2 w-24 h-24 object-contain" />
+      <div class="text-xs text-gray-400 line-through">۳,۵۰۰,۰۰۰ تومان</div>
+      <div class="text-sm font-semibold text-gray-800">۲,۹۰۰,۰۰۰ تومان</div>
+      <div class="mt-1">
+        <span class="inline-block bg-red-600 text-white text-xs px-2 py-0.5 rounded-full">٪۱۷</span>
+      </div>
+    </a>
+    <a href="#" class="text-center">
+      <img src="https://dkstatics-public.digikala.com/digikala-products/6e31f3e002a73d594764c324c1a4274c0c125550_1743851617.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80" alt="product" class="mx-auto mb-2 w-24 h-24 object-contain" />
+      <div class="text-xs text-gray-400 line-through">۳,۵۰۰,۰۰۰ تومان</div>
+      <div class="text-sm font-semibold text-gray-800">۲,۹۰۰,۰۰۰ تومان</div>
+      <div class="mt-1">
+        <span class="inline-block bg-red-600 text-white text-xs px-2 py-0.5 rounded-full">٪۱۷</span>
+      </div>
+    </a>
+    <a href="#" class="text-center">
+      <img src="https://dkstatics-public.digikala.com/digikala-products/706ee26c939cdda9da34803d70faf29e451c89b5_1744305148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80" alt="product" class="mx-auto mb-2 w-24 h-24 object-contain" />
+      <div class="text-xs text-gray-400 line-through">۳,۵۰۰,۰۰۰ تومان</div>
+      <div class="text-sm font-semibold text-gray-800">۲,۹۰۰,۰۰۰ تومان</div>
+      <div class="mt-1">
+        <span class="inline-block bg-red-600 text-white text-xs px-2 py-0.5 rounded-full">٪۱۷</span>
+      </div>
+    </a>
+    <a href="#" class="text-center">
+      <img src="https://dkstatics-public.digikala.com/digikala-products/f902dd643285125179e58aed59cb53cc0ac77a5b_1744134676.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80" alt="product" class="mx-auto mb-2 w-24 h-24 object-contain" />
+      <div class="text-xs text-gray-400 line-through">335000 تومان</div>
+      <div class="text-sm font-semibold text-gray-800">290000 تومان</div>
+      <div class="mt-1">
+        <span class="inline-block bg-red-600 text-white text-xs px-2 py-0.5 rounded-full">٪۱۷</span>
+      </div>
+    </a>
+    <!-- 6 محصول دیگر -->
+  </div>
+</section>
+      
+    <div class="articles-section">
+      <h2 class="articles-title">خواندنی ها </h2>
+      <div class="articles">
+        <div class="article-item">
+          <img
+            src="https://www.digikala.com/mag/wp-content/uploads/2025/03/chatgpt-ghibli-4.jpg?x-oss-process=image/format,webp/quality,q_80"
+            alt="Article 1"
+          />
+          <div class="article-info">
+            <h3><a href="https://www.digikala.com/mag/">استودیو جیبلی</a></h3>
+            <p>با قابلیت جدید Chatgpt جادوی استودیو جیبلی در دستان شماست!</p>
+            <a href="https://www.digikala.com/mag/" class="read-more"
+              >مطالب بیشتر</a
+            >
+          </div>
+          
+        </div>
+        <div class="article-item">
+          <img
+            src="https://www.digikala.com/mag/wp-content/uploads/2025/03/a-literary-haft-seen-for-families.jpg?x-oss-process=image/format,webp/quality,q_80"
+            alt="Article 2"
+          />
+          <div class="article-info">
+            <h3><a href="https://www.digikala.com/mag/">هفت سین کتابی؛</a></h3>
+            <p>سال جدید را با این کتاب‌های خواندنی آغاز کنید</p>
+            <a href="https://www.digikala.com/mag/" class="read-more"
+              >مطالب بیشتر</a
+            >
+          </div>
+        </div>
+        <div class="article-item">
+          <img
+            src="https://www.digikala.com/mag/wp-content/uploads/2025/03/nowruz-1404-movies.jpg?x-oss-process=image/format,webp/quality,q_80"
+            alt="Article 3"
+          />
+          <div class="article-info">
+            <h3><a href="https://www.digikala.com/mag/">اکران نوروز</a></h3>
+            <p>معرفی فیلم‌های اکران نوروز ۱۴۰۴؛ در سینماها چی ببینیم؟</p>
+            <a href="https://www.digikala.com/mag/" class="read-more"
+              >مطالب بیشتر</a
+            >
+          </div>
+        </div>
+        <div class="article-item">
+          <img
+            src="https://www.digikala.com/mag/wp-content/uploads/2025/03/Pistachio1.jpg?x-oss-process=image/format,webp/quality,q_80"
+            alt="Article 4"
+          />
+          <div class="article-info">
+            <h3><a href="https://www.digikala.com/mag/">خرید پسته</a></h3>
+            <p>راهنمای جامع خرید بهترین پسته</p>
+            <a href="https://www.digikala.com/mag/" class="read-more"
+              >مطالب بیشتر</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- دکمه -->
+
+    <button class="support-button" onclick="toggleSupportBox()">
+      <i class="fas fa-headset"></i>
+    </button>
+    <!-- پنجره پشتیبانی -->
+    <div class="support-box" id="supportBox">
+      <div class="support-header">
+        <span>پشتیبانی آنلاین</span>
+        <span class="close-btn" onclick="toggleSupportBox()">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <path d="M15 18l-6-6 6-6" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+      </div>
+
+      <div class="question" onclick="toggleAnswer(this)">
+        چگونه می‌توانم یک پروفایل ایجاد کنم؟
+        <div class="answer">ابتدا وارد سایت شوید، سپس از منوی کاربری، گزینه ایجاد پروفایل را انتخاب کنید.</div>
+      </div>
+
+      <div class="question" onclick="toggleAnswer(this)">
+        چطور در دیجی‌کالا سفارش خود را ثبت کنم؟
+        <div class="answer">بعد از ورود به پروفایل، کالای مورد نظر را به سبد اضافه کرده و مراحل پرداخت را طی کنید.</div>
+      </div>
+
+      <div class="question" onclick="toggleAnswer(this)">
+        کالایی که در طرح پیشنهاد شگفت‌انگیز باشد را می‌توان بیش از یک عدد خریداری کرد؟
+        <div class="answer">خیر، معمولاً این کالاها محدودیت خرید یک عدد دارند.</div>
+      </div>
+
+      <div class="contact-us" onclick="window.location.href='/contact'">تماس با ما</div>
+    </div>
+    
+    <footer class="site-footer">
+      <div class="footer-top-border"></div>
+
+      <div class="footer-contact">
+        <img
+          src="https://www.digikala.com/brand/full-horizontal.svg"
+          alt="دیجی‌کالا"
+          class="footer-logo"
+        />
+        <p>تلفن پشتیبانی: ۰۲۱-۹۱۰۰۰۰۰۰</p>
+        <p>۷ روز هفته، ۲۴ ساعته پاسخگوی شما هستیم</p>
+      </div>
+      <button onclick="scrollToTop()" class="scroll-top-btn">
+        بازگشت به بالا
+      </button>
+      <div class="footer-icons">
+        <div class="icon-item">
+          <img
+            src="https://www.digikala.com/statics/img/svg/footer/express-delivery.svg"
+            alt="تحویل اکسپرس"
+          />
+          <p>امکان تحویل اکسپرس</p>
+        </div>
+        <div class="icon-item">
+          <img
+            src="https://www.digikala.com/statics/img/svg/footer/cash-on-delivery.svg"
+            alt="پرداخت در محل"
+          />
+          <p>امکان پرداخت در محل</p>
+        </div>
+        <div class="icon-item">
+          <img
+            src="https://www.digikala.com/statics/img/svg/footer/support.svg"
+            alt="۷ روز ضمانت بازگشت"
+          />
+          <p>۷ روز ضمانت بازگشت کالا</p>
+        </div>
+        <div class="icon-item">
+          <img
+            src="https://www.digikala.com/statics/img/svg/footer/days-return.svg"
+            alt="ضمانت اصل بودن کالا"
+          />
+          <p>ضمانت اصل بودن کالا</p>
+        </div>
+        <div class="icon-item">
+          <img
+            src="https://www.digikala.com/statics/img/svg/footer/original-products.svg"
+            alt="پشتیبانی ۲۴ ساعته"
+          />
+          <p>پشتیبانی ۲۴ ساعته</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-column">
+          <h4>با دیجی‌کالا</h4>
+          <ul>
+            <li><a href="#">اتاق خبر دیجی‌کالا</a></li>
+            <li><a href="#">فروش در دیجی‌کالا</a></li>
+            <li><a href="#">فرصت‌های شغلی</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>خدمات مشتریان</h4>
+          <ul>
+            <li><a href="#">پاسخ به پرسش‌های متداول</a></li>
+            <li><a href="#">رویه‌های بازگرداندن کالا</a></li>
+            <li><a href="#">شرایط استفاده</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>راهنمای خرید از دیجی‌کالا</h4>
+          <ul>
+            <li><a href="#">نحوه ثبت سفارش</a></li>
+            <li><a href="#">رویه ارسال سفارش</a></li>
+            <li><a href="#">شیوه‌های پرداخت</a></li>
+          </ul>
+        </div>
+        <div class="footer-column social">
+          <h4>همراه ما باشید!</h4>
+          <div class="social-icons">
+            <a href="#"
+              ><img
+                src="data:image/jpeg;base64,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"
+                alt="Instagram"
+            /></a>
+            <a href="#"
+              ><img
+                src="data:image/png;base64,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"
+                alt="Twitter"
+            /></a>
+            <a href="#"
+              ><img
+                src="data:image/png;base64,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"
+                alt="LinkedIn"
+            /></a>
+            <a href="#"
+              ><img
+                src="data:image/png;base64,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"
+                alt="Aparat"
+            /></a>
+          </div>
+          <p>با ثبت ایمیل از جدیدترین تخفیف‌ها باخبر شوید</p>
+          <form>
+            <input type="email" placeholder="ایمیل شما" />
+            <button type="submit">ثبت</button>
+          </form>
+        </div>
+      </div>
+    </footer>
+
+    <a href="https://www.digikala.com/landing/supermarket/" class="supermarket-btn" id="superBtn">
+      <img src="https://cdn-icons-png.freepik.com/512/5975/5975169.png" alt="سبد">
+      <span class="main-text">سوپرمارکت</span>
+      <span class="extra-text">تنوع بالا و پرتخفیف</span>
+    </a>
+
+
+
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+    <script>
+      const swiper = new Swiper(".mySwiper", {
+        loop: true,
+        autoplay: {
+          delay: 5000,
+          disableOnInteraction: false,
+        },
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+      });
+
+      
+        const categories = document.querySelectorAll(".main-category li");
+        const subCategories = document.querySelectorAll(".sub-category");
+        categories.forEach(cat => {
+            cat.addEventListener("mouseenter", () => {
+                subCategories.forEach(sub => sub.style.display = "none");
+                const target = document.getElementById(cat.dataset.target);
+                if (target) target.style.display = "block";
+            });
+        });
+
+      
+        document.addEventListener("DOMContentLoaded", () => {
+          const items = document.querySelectorAll(".category-list li");
+          const subs = document.querySelectorAll(".subcategory");
+      
+          items.forEach(item => {
+            item.addEventListener("mouseenter", () => {
+              subs.forEach(sub => sub.style.display = "none");
+              const targetId = item.getAttribute("data-target");
+              const targetSub = document.getElementById(targetId);
+              if (targetSub) {
+                targetSub.style.display = "block";
+              }
+            });
+          });
+      
+          // پنهان کردن زیرمنوها در شروع
+          subs.forEach(sub => sub.style.display = "none");
+        });
+    
+    </script>
+  </body>
+</html>
+
+
